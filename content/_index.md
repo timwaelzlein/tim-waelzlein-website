@@ -8,9 +8,7 @@ description: "Wildlife und Makrofotografie"
 
 Ich bin Tim, 
 
-leidenschaftlicher **Hobby-Fotograf** und **Biologiestudent**. Im laufe der Jahre habe ich die **Wildlife-Fotografie** für mich persönlich entdeckt und mache seitdem Aufnahmen von spektakulären Szenen, die oft direkt in unserer unmittelbaren Nähe passieren. Ich habe es mir zur Aufgabe gemacht, nicht nur die atemberaubendsten Tiere und seltensten Vögel zu fotografieren, sondern auch die, die wir vielleicht im ersten Augenblick gar nicht als so spektakulär einschätzen würden.
-
-Vor allem die **Makro-Welt** bietet da ganz beindruckende Szenen.
+leidenschaftlicher **Hobby-Fotograf** und studiere **Biowissenschaften**. Auf dieser Seite möchte ich meine Aufnahmen präsentieren und so ein kleines Archiv anlegen, für mich selbst aber auch für jeden, den es interessiert. Im Laufe der Jahre habe ich die **Wildlife-Fotografie** für mich persönlich entdeckt und mache seitdem Aufnahmen von spektakulären Szenen, die oft direkt in unserer unmittelbaren Nähe passieren. Ich habe es mir zur Aufgabe gemacht, nicht nur die atemberaubendsten Tiere und seltensten Vögel zu fotografieren, sondern auch die, die wir vielleicht im ersten Augenblick gar nicht als so spektakulär einschätzen würden. Deshalb findest du auf meiner Seite auch viele Fotos von Rotkehlchen, Eisvögeln und Eichhörnchen - meine persönlichen Foto-Models...
 
 Viel Spaß beim Erkunden meines Portfolios und beim Bestaunen der Natur!
 
@@ -30,6 +28,6 @@ Ich bin immer wieder begeistert von dieser kleinen, für uns nicht so wahrnehmba
 
 **📸 Weitere Projekte**
 
-Ich möchte mich auch in anderen Facetten der Fotografie versuchen und in Zukunft auch noch das ein oder andere Film-Projekt starten.
+Ich möchte in Zukunft auch mal Videos versuchen - Vlogs, Reviews oder anderes. Gerade fehlt mir dafür aber einfach die Zeit.
 
 

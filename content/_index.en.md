@@ -8,9 +8,7 @@ description: "Wildlife and macro photography"
 
 I'm Tim,
 
-a passionate **hobby photographer** and **biology student**. Over the years I've discovered **wildlife photography** for myself, and ever since I've been capturing spectacular scenes that often happen right in our immediate surroundings. I've made it my mission not only to photograph the most breathtaking animals and rarest birds, but also the ones we might not consider all that spectacular at first glance.
-
-The **macro world** in particular offers some truly impressive scenes.
+a passionate **hobby photographer** currently studying **biosciences**. On this site I'd like to showcase my photos and build a little archive, for myself but also for anyone who's interested. Over the years I've discovered **wildlife photography** for myself, and ever since I've been capturing spectacular scenes that often happen right in our immediate surroundings. I've made it my mission not only to photograph the most breathtaking animals and rarest birds, but also the ones we might not consider all that spectacular at first glance. That's why you'll find plenty of photos of robins, kingfishers and squirrels on my site – my personal photo models...
 
 Have fun exploring my portfolio and marvelling at nature!
 
@@ -30,4 +28,4 @@ I'm continually fascinated by this small world we barely perceive, and its sense
 
 **📸 Other projects**
 
-I'd also like to try my hand at other facets of photography, and start the odd film project in the future.
+In the future I'd also like to try my hand at videos – vlogs, reviews or something else. Right now, though, I simply don't have the time.
